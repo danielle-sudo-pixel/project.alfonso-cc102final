@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1796171184 source:/home/lornaortega64/intcblocks/Alfonso.ProjectC++ 14.CC101 X/main.cpp
+	<iostream>
+	<iomanip>
+	<string>
+
